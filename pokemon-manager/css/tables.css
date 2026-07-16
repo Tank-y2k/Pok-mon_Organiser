@@ -1,0 +1,1 @@
+.table-wrap{overflow:auto;border:1px solid var(--border);border-radius:var(--radius)}table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{padding:.7rem .85rem;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}th{position:sticky;top:0;background:var(--panel-2);color:var(--muted);font-weight:700}tr:hover td{background:#1c2129}
